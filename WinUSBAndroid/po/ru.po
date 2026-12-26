@@ -1,0 +1,465 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WinD-USB 1.2.11\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "WindUSB Creator"
+msgstr "Создание загрузочной флешки WindUSB"
+
+msgid "Select USB Drive"
+msgstr "Выберите USB-накопитель"
+
+msgid "Next"
+msgstr "Далее"
+
+msgid "Select ISO"
+msgstr "Выберите ISO"
+
+msgid "Select ISO File"
+msgstr "Выбрать файл ISO"
+
+msgid "Click to browse"
+msgstr "Нажмите, чтобы выбрать файл"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Flash USB"
+msgstr "Записать на USB"
+
+msgid "_Cancel"
+msgstr "_Отмена"
+
+msgid "_Open"
+msgstr "_Открыть"
+
+msgid "ISO images (*.iso)"
+msgstr "Образы ISO (*.iso)"
+
+msgid "Selected (Valid)"
+msgstr "Выбран (проверен)"
+
+msgid "Invalid ISO"
+msgstr "Некорректный ISO"
+
+msgid "Missing install.wim/esd"
+msgstr "Не найден install.wim или install.esd"
+
+msgid "WARNING: ALL DATA on {} will be DELETED. Proceed?"
+msgstr "ВНИМАНИЕ: ВСЕ ДАННЫЕ на накопителе {} БУДУТ УДАЛЕНЫ. Продолжить?"
+
+msgid "_Yes"
+msgstr "_Да"
+
+msgid "_No"
+msgstr "_Нет"
+
+msgid "Waiting..."
+msgstr "Ожидание…"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Finish & Exit"
+msgstr "Готово и выйти"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Donate"
+msgstr "Поддержать проект"
+
+msgid "Could not open your web browser. You can copy the link below:"
+msgstr "Не удалось открыть браузер. Скопируйте ссылку ниже:"
+
+msgid "Main Menu"
+msgstr "Главное меню"
+
+msgid "About WindUSB"
+msgstr "О WindUSB"
+
+msgid "License"
+msgstr "Лицензия"
+
+msgid "Create bootable Windows USB drives on Linux"
+msgstr "Создание загрузочных USB-накопителей Windows в Linux"
+
+msgid "Bundled tools"
+msgstr "Встроенные инструменты"
+
+msgid "Support WindUSB"
+msgstr "Поддержать WindUSB"
+
+msgid "WindUSB is free and open source. If it helped you, consider supporting its development:"
+msgstr "WindUSB — свободная программа с открытым исходным кодом. Если она вам помогла, поддержите её разработку:"
+
+msgid "Donate with PayPal"
+msgstr "Поддержать через PayPal"
+
+msgid "Pix (Brazil)"
+msgstr "Pix (Бразилия)"
+
+msgid "Scan with your bank app, or copy the Pix code:"
+msgstr "Отсканируйте код в банковском приложении или скопируйте Pix-код:"
+
+msgid "Copy Pix Code"
+msgstr "Скопировать Pix-код"
+
+msgid "Copied!"
+msgstr "Скопировано!"
+
+msgid "Installation Finished! You can now safely unplug the drive."
+msgstr "Установка завершена! Теперь накопитель можно безопасно отключить."
+
+msgid "Error: {}"
+msgstr "Ошибка: {}"
+
+msgid "Cannot locate application path"
+msgstr "Не удалось определить путь к приложению"
+
+msgid "Cannot start pkexec: {}"
+msgstr "Не удалось запустить pkexec: {}"
+
+msgid "Authentication was cancelled or failed."
+msgstr "Проверка подлинности отменена или не выполнена."
+
+msgid "The flashing helper exited unexpectedly."
+msgstr "Вспомогательный процесс записи неожиданно завершился."
+
+msgid "Formatting drive {}..."
+msgstr "Форматирование накопителя {}…"
+
+msgid "Extracting install image..."
+msgstr "Извлечение образа установки…"
+
+msgid "Extracting boot files..."
+msgstr "Извлечение загрузочных файлов…"
+
+msgid "Writing install image: {} / {} MB"
+msgstr "Запись образа установки: {} / {} МБ"
+
+msgid "Flushing cache: {} MB left"
+msgstr "Сброс данных из кэша: осталось {} МБ"
+
+msgid "Finishing writes, please don't unplug..."
+msgstr "Завершение записи, не отключайте накопитель…"
+
+msgid "Helper must run as root"
+msgstr "Вспомогательный процесс должен выполняться с правами root"
+
+msgid "Internal error"
+msgstr "Внутренняя ошибка"
+
+msgid "Cancelled"
+msgstr "Отменено"
+
+msgid "Device not found: {}"
+msgstr "Устройство не найдено: {}"
+
+msgid "Target is not under /dev"
+msgstr "Целевой путь не находится в /dev"
+
+msgid "Cannot stat device: {}"
+msgstr "Не удалось получить сведения об устройстве: {}"
+
+msgid "Target is not a block device"
+msgstr "Целевой объект не является блочным устройством"
+
+msgid "lsblk failed: {}"
+msgstr "Ошибка lsblk: {}"
+
+msgid "Refusing to write: target is not a USB disk"
+msgstr "Запись отменена: целевое устройство не является USB-накопителем"
+
+msgid "ISO not found: {}"
+msgstr "Файл ISO не найден: {}"
+
+msgid "ISO path is not a regular file"
+msgstr "Путь ISO не указывает на обычный файл"
+
+msgid "7z failed: {}"
+msgstr "Ошибка 7z: {}"
+
+msgid "Invalid ISO: install.wim/esd not found"
+msgstr "Некорректный ISO: install.wim или install.esd не найден"
+
+msgid "Not enough temporary disk space: need {} MB ({}). Free up space and try again."
+msgstr "Недостаточно места во временном хранилище: требуется {} МБ ({}). Освободите место и повторите попытку."
+
+msgid "Cannot create {}: {}"
+msgstr "Не удалось создать {}: {}"
+
+msgid "Drive disconnected before formatting"
+msgstr "Накопитель отключён до начала форматирования"
+
+msgid "Partitioning failed (sgdisk). Drive may have been removed."
+msgstr "Не удалось создать разделы (sgdisk). Возможно, накопитель отключён."
+
+msgid "Partition did not appear after partitioning."
+msgstr "После разметки раздел не обнаружен."
+
+msgid "Formatting failed. Drive may have been removed."
+msgstr "Не удалось отформатировать накопитель. Возможно, он отключён."
+
+msgid "Failed to mount USB drive: {}"
+msgstr "Не удалось подключить USB-накопитель: {}"
+
+msgid "mount failed: {}"
+msgstr "Ошибка монтирования: {}"
+
+msgid "Failed to extract install.wim/esd from ISO"
+msgstr "Не удалось извлечь install.wim или install.esd из ISO"
+
+msgid "install.esd is larger than 4 GB and cannot be stored on FAT32"
+msgstr "Размер install.esd превышает 4 ГБ — файл нельзя сохранить на FAT32"
+
+msgid "Drive removed or 7z error during extraction."
+msgstr "Накопитель отключён или при извлечении произошла ошибка 7z."
+
+msgid "Drive removed or error while writing install image."
+msgstr "Накопитель отключён или произошла ошибка при записи образа установки."
+
+msgid "Drive disconnected during final sync."
+msgstr "Накопитель отключён во время финальной синхронизации."
+
+msgid "Drive was unplugged during final sync."
+msgstr "Накопитель был отключён во время финальной синхронизации."
+
+msgid "Failed to start {}: {}"
+msgstr "Не удалось запустить {}: {}"
+
+msgid "Wait failed: {}"
+msgstr "Ошибка ожидания: {}"
+
+msgid "Bootable image"
+msgstr "Загрузочный образ"
+
+msgid "{} · DD mode: written as-is"
+msgstr "{} · режим DD: запись без изменений"
+
+msgid "The file is too small to be an ISO"
+msgstr "Файл слишком мал для образа ISO"
+
+msgid "Not an ISO image"
+msgstr "Это не образ ISO"
+
+msgid "This ISO is not bootable"
+msgstr "Этот ISO не является загрузочным"
+
+msgid "The ISO's partition table is not valid"
+msgstr "Таблица разделов ISO некорректна"
+
+msgid "Not a Windows ISO, and not a hybrid ISO that can be written in DD mode"
+msgstr "Это не образ Windows и не гибридный ISO для записи в режиме DD"
+
+msgid "Cannot open ISO: {}"
+msgstr "Не удалось открыть ISO: {}"
+
+msgid "Writing image: {} / {} MB"
+msgstr "Запись образа: {} / {} МБ"
+
+msgid "USB drive is too small: needs {} MB, has {} MB"
+msgstr "Недостаточно места на USB-накопителе: требуется {} МБ, доступно {} МБ"
+
+msgid "Drive removed or error while writing image."
+msgstr "Накопитель отключён или произошла ошибка при записи образа."
+
+msgid "Cannot open {}: {}"
+msgstr "Не удалось открыть {}: {}"
+
+msgid "Cannot read drive size: {}"
+msgstr "Не удалось определить объём накопителя: {}"
+
+msgid "Bypass Windows 11 requirements"
+msgstr "Обойти требования Windows 11"
+
+msgid "No TPM 2.0, Secure Boot or 4 GB RAM checks, and no Microsoft account required."
+msgstr "Без проверок TPM 2.0, Secure Boot и 4 ГБ ОЗУ; учётная запись Microsoft не потребуется."
+
+msgid "Cannot write autounattend.xml: {}"
+msgstr "Не удалось записать autounattend.xml: {}"
+
+msgid "Create bootable Windows USB drives on Android"
+msgstr "Создание загрузочных USB-накопителей Windows на Android"
+
+msgid "USB access, partitioning, FAT32, ISO reading and WIM splitting are built into WindUSB (Rust)."
+msgstr "WindUSB включает собственные средства доступа к USB, разметки, FAT32, чтения ISO и разбиения WIM (Rust)."
+
+msgid "Report an issue"
+msgstr "Сообщить о проблеме"
+
+msgid "Connect a USB drive with an OTG adapter"
+msgstr "Подключите USB-накопитель через OTG-переходник"
+
+msgid "No USB drive found"
+msgstr "USB-накопитель не найден"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Tap to allow access"
+msgstr "Нажмите, чтобы разрешить доступ"
+
+msgid "Everything on it will be erased"
+msgstr "Все данные на нём будут удалены"
+
+msgid "Windows, Linux or another bootable ISO"
+msgstr "Windows, Linux или другой загрузочный ISO"
+
+msgid "Tap to browse"
+msgstr "Нажмите, чтобы выбрать файл"
+
+msgid "Windows installer"
+msgstr "Установщик Windows"
+
+msgid "Windows setup will let you create a local account instead of signing in with a Microsoft account."
+msgstr "Установщик Windows позволит создать локальную учётную запись без входа в аккаунт Microsoft."
+
+msgid "Format"
+msgstr "Форматирование"
+
+msgid "Boot files"
+msgstr "Загрузочные файлы"
+
+msgid "Windows image"
+msgstr "Образ Windows"
+
+msgid "Write image"
+msgstr "Запись образа"
+
+msgid "Finish"
+msgstr "Завершение"
+
+msgid "Keep the drive connected until it finishes."
+msgstr "Не отключайте накопитель до завершения записи."
+
+msgid "Elapsed: {}"
+msgstr "Прошло времени: {}"
+
+msgid "Your Windows installer is ready"
+msgstr "Установочная флешка Windows готова"
+
+msgid "Your bootable drive is ready"
+msgstr "Загрузочный накопитель готов"
+
+msgid "Boot the PC from this drive to install Windows."
+msgstr "Загрузите компьютер с этого накопителя, чтобы установить Windows."
+
+msgid "Boot the PC from this drive to start the system."
+msgstr "Загрузите компьютер с этого накопителя, чтобы запустить систему."
+
+msgid "Drive"
+msgstr "Накопитель"
+
+msgid "Image"
+msgstr "Образ"
+
+msgid "Time"
+msgstr "Время"
+
+msgid "Windows 11 requirements"
+msgstr "Требования Windows 11"
+
+msgid "Bypassed · local account allowed"
+msgstr "Требования отключены · доступна локальная учётная запись"
+
+msgid "Flash another drive"
+msgstr "Записать на другой накопитель"
+
+msgid "Try again"
+msgstr "Повторить"
+
+msgid "The app was closed while writing. Please flash the drive again."
+msgstr "Приложение закрылось во время записи. Запишите накопитель повторно."
+
+msgid "Cannot read ISO: {}"
+msgstr "Не удалось прочитать ISO: {}"
+
+msgid "A file is larger than 4 GB and cannot be stored on FAT32"
+msgstr "Размер файла превышает 4 ГБ — его нельзя сохранить на FAT32"
+
+msgid "Drive removed or error while writing boot files."
+msgstr "Накопитель отключён или произошла ошибка при записи загрузочных файлов."
+
+msgid "Partitioning failed. Drive may have been removed."
+msgstr "Не удалось разметить накопитель. Возможно, он отключён."
+
+msgid "USB drive is full"
+msgstr "На USB-накопителе закончилось место"
+
+msgid "Modified Russian edition · 2026-12-23. No warranty; redistribution under GPL-3.0-or-later. See License."
+msgstr "Русская редакция · 23.12.2026. Без гарантий; распространение по GPL-3.0-or-later. См. «Лицензия»."
+
+msgid "This USB supports both Legacy BIOS and UEFI boot."
+msgstr "Этот USB-накопитель поддерживает загрузку как в режиме Legacy BIOS, так и UEFI."
+
+msgid "Windows ISO is missing required Legacy BIOS or UEFI boot files."
+msgstr "В ISO Windows отсутствуют обязательные файлы загрузки Legacy BIOS или UEFI."
+
+#. Build-time check for required Windows boot code
+msgid "Windows boot code is unavailable in this build."
+msgstr "Загрузочный код Windows недоступен в этой сборке."
+
+#. Successful USB flash: prompt for the explicit release action
+msgid "Writing finished. Press the button below to release the USB connection before unplugging."
+msgstr "Запись завершена. Нажмите кнопку ниже, чтобы освободить USB-подключение перед отключением флешки."
+
+msgid "Safely remove USB"
+msgstr "Безопасно извлечь USB"
+
+msgid "Releasing USB..."
+msgstr "Освобождение USB..."
+
+msgid "WinD-USB released the USB connection. If Android mounts the drive, use Android's eject option before unplugging."
+msgstr "WinD-USB освободило USB-подключение. Если Android смонтирует накопитель, используйте системную команду извлечения перед отключением."
+
+msgid "WinD-USB no longer holds this USB connection. Use Android's eject option before unplugging."
+msgstr "WinD-USB больше не удерживает это USB-подключение. Используйте системную команду извлечения Android перед отключением."
+
+msgid "Could not release the USB connection. Use Android's eject option before unplugging."
+msgstr "Не удалось освободить USB-подключение. Используйте системную команду извлечения Android перед отключением."
+
+msgid "WinD-USB released the USB connection. You can now safely unplug it. If Android shows the drive in storage, eject it there first."
+msgstr "WinD-USB освободило USB-подключение. Теперь накопитель можно безопасно отключить. Если Android отображает его в хранилище, сначала извлеките его там."
+
+msgid "WinD-USB no longer holds this USB connection. If Android shows the drive in storage, eject it there; otherwise you can unplug it."
+msgstr "WinD-USB больше не удерживает это USB-подключение. Если Android отображает накопитель в хранилище, извлеките его там; если нет — можно отключать."
+
+msgid "Could not release the USB connection. Keep it connected and try again."
+msgstr "Не удалось освободить USB-подключение. Не отключайте накопитель и попробуйте ещё раз."
+
+#. Post-write data verification
+msgid "Verifying written data..."
+msgstr "Проверка записанных данных…"
+
+msgid "Could not prepare USB drive verification."
+msgstr "Не удалось подготовить проверку USB-накопителя."
+
+msgid "USB drive verification failed. Read-back data does not match the ISO."
+msgstr "Проверка USB-накопителя не пройдена: считанные данные не совпадают с ISO."
+
+msgid "Could not verify written data on the USB drive."
+msgstr "Не удалось проверить записанные данные на USB-накопителе."
+
+
+#. Operation log screen
+msgid "Operation log"
+msgstr "Журнал действий"
+
+msgid "Save as text"
+msgstr "Сохранить как текст"
+
+msgid "The log stays on this device until you save it."
+msgstr "Журнал хранится на этом устройстве, пока вы не сохраните его в файл."
+
+msgid "No log entries yet."
+msgstr "Записей пока нет."
+
+msgid "Log saved."
+msgstr "Журнал сохранён."
+
+msgid "Could not save the log."
+msgstr "Не удалось сохранить журнал."

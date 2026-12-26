@@ -1,0 +1,513 @@
+# WindUSB-GUI translation template
+# This file is distributed under the same license as WindUSB-GUI (GPL-3.0-or-later).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WinD-USB 1.2.11\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Window title
+msgid "WindUSB Creator"
+msgstr "Створення завантажувальних флешок WindUSB"
+
+#. Drive page
+msgid "Select USB Drive"
+msgstr "Виберіть USB-накопичувач"
+
+msgid "Next"
+msgstr "Далі"
+
+#. ISO page
+msgid "Select ISO"
+msgstr "Виберіть ISO"
+
+msgid "Select ISO File"
+msgstr "Вибрати файл ISO"
+
+msgid "Click to browse"
+msgstr "Натисніть, щоб вибрати файл"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Flash USB"
+msgstr "Записати на USB"
+
+#. File chooser buttons (_ marks the keyboard shortcut letter)
+msgid "_Cancel"
+msgstr "_Скасувати"
+
+msgid "_Open"
+msgstr "_Відкрити"
+
+msgid "ISO images (*.iso)"
+msgstr "Образи ISO (*.iso)"
+
+msgid "Selected (Valid)"
+msgstr "Вибрано (дійсний)"
+
+msgid "Invalid ISO"
+msgstr "Недійсний ISO"
+
+msgid "Missing install.wim/esd"
+msgstr "Не знайдено install.wim/esd"
+
+#. Confirmation dialog. {} is the drive, e.g. /dev/sdb
+msgid "WARNING: ALL DATA on {} will be DELETED. Proceed?"
+msgstr "УВАГА: УСІ ДАНІ на {} БУДЕ ВИДАЛЕНО. Продовжити?"
+
+msgid "_Yes"
+msgstr "_Так"
+
+msgid "_No"
+msgstr "_Ні"
+
+#. Progress page
+msgid "Waiting..."
+msgstr "Очікування…"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Finish & Exit"
+msgstr "Завершити й вийти"
+
+msgid "Close"
+msgstr "Закрити"
+
+#. Footer link to the PayPal donation page
+msgid "Donate"
+msgstr "Підтримати"
+
+#. Shown when the donate link cannot be opened; the link is shown below it
+msgid "Could not open your web browser. You can copy the link below:"
+msgstr "Не вдалося відкрити веббраузер. Ви можете скопіювати посилання нижче:"
+
+#. Main menu (hamburger button) tooltip
+msgid "Main Menu"
+msgstr "Головне меню"
+
+#. Main menu item
+msgid "About WindUSB"
+msgstr "Про WindUSB"
+
+#. Main menu item, and the title of the license window
+msgid "License"
+msgstr "Ліцензія"
+
+#. Short description in the About window
+msgid "Create bootable Windows USB drives on Linux"
+msgstr "Створюйте завантажувальні USB-накопичувачі Windows у Linux"
+
+#. About window: heading above the list of third-party tools bundled in the AppImage
+msgid "Bundled tools"
+msgstr "Вбудовані інструменти"
+
+#. Title of the donate window
+msgid "Support WindUSB"
+msgstr "Підтримати WindUSB"
+
+#. Donate window: text above the payment options
+msgid "WindUSB is free and open source. If it helped you, consider supporting its development:"
+msgstr "WindUSB — безкоштовна програма з відкритим кодом. Якщо вона стала вам у пригоді, підтримайте її розробку:"
+
+#. Donate window button
+msgid "Donate with PayPal"
+msgstr "Підтримати через PayPal"
+
+#. Donate window: heading of the Pix section (Pix is Brazil's instant payment system)
+msgid "Pix (Brazil)"
+msgstr "Pix (Бразилія)"
+
+#. Donate window: text above the Pix QR code
+msgid "Scan with your bank app, or copy the Pix code:"
+msgstr "Відскануйте код у банківському застосунку або скопіюйте код Pix:"
+
+#. Donate window button
+msgid "Copy Pix Code"
+msgstr "Скопіювати код Pix"
+
+#. Shown on the Copy Pix Code button for 2 seconds after clicking it
+msgid "Copied!"
+msgstr "Скопійовано!"
+
+msgid "Installation Finished! You can now safely unplug the drive."
+msgstr "Встановлення завершено! Тепер накопичувач можна безпечно від’єднати."
+
+#. {} is the error message
+msgid "Error: {}"
+msgstr "Помилка: {}"
+
+msgid "Cannot locate application path"
+msgstr "Не вдалося знайти шлях до програми"
+
+msgid "Cannot start pkexec: {}"
+msgstr "Не вдалося запустити pkexec: {}"
+
+msgid "Authentication was cancelled or failed."
+msgstr "Автентифікацію скасовано або не вдалося виконати."
+
+msgid "The flashing helper exited unexpectedly."
+msgstr "Допоміжний процес запису несподівано завершився."
+
+#. Progress messages sent by the flashing helper
+msgid "Formatting drive {}..."
+msgstr "Форматування накопичувача {}…"
+
+msgid "Extracting install image..."
+msgstr "Розпакування образу встановлення…"
+
+msgid "Extracting boot files..."
+msgstr "Розпакування завантажувальних файлів…"
+
+#. {} / {} are megabytes written / total
+msgid "Writing install image: {} / {} MB"
+msgstr "Запис образу встановлення: {} / {} МБ"
+
+msgid "Flushing cache: {} MB left"
+msgstr "Очищення кешу: залишилося {} МБ"
+
+msgid "Finishing writes, please don't unplug..."
+msgstr "Завершення запису, не від’єднуйте накопичувач…"
+
+#. Error messages sent by the flashing helper
+msgid "Helper must run as root"
+msgstr "Допоміжний процес має запускатися від імені root"
+
+msgid "Internal error"
+msgstr "Внутрішня помилка"
+
+msgid "Cancelled"
+msgstr "Скасовано"
+
+msgid "Device not found: {}"
+msgstr "Пристрій не знайдено: {}"
+
+msgid "Target is not under /dev"
+msgstr "Цільовий шлях не знаходиться в /dev"
+
+msgid "Cannot stat device: {}"
+msgstr "Не вдалося отримати інформацію про пристрій: {}"
+
+msgid "Target is not a block device"
+msgstr "Цільовий об’єкт не є блочним пристроєм"
+
+msgid "lsblk failed: {}"
+msgstr "Помилка lsblk: {}"
+
+msgid "Refusing to write: target is not a USB disk"
+msgstr "Запис скасовано: цільовий пристрій не є USB-диском"
+
+msgid "ISO not found: {}"
+msgstr "ISO не знайдено: {}"
+
+msgid "ISO path is not a regular file"
+msgstr "Шлях ISO не вказує на звичайний файл"
+
+msgid "7z failed: {}"
+msgstr "Помилка 7z: {}"
+
+msgid "Invalid ISO: install.wim/esd not found"
+msgstr "Недійсний ISO: install.wim/esd не знайдено"
+
+#. First {} is a size in MB, second {} lists the checked folders
+msgid "Not enough temporary disk space: need {} MB ({}). Free up space and try again."
+msgstr "Недостатньо місця на тимчасовому диску: потрібно {} МБ ({}). Звільніть місце й повторіть спробу."
+
+#. {} is a folder, then the system error
+msgid "Cannot create {}: {}"
+msgstr "Не вдалося створити {}: {}"
+
+msgid "Drive disconnected before formatting"
+msgstr "Накопичувач від’єднано до початку форматування"
+
+msgid "Partitioning failed (sgdisk). Drive may have been removed."
+msgstr "Не вдалося розділити диск (sgdisk). Можливо, накопичувач від’єднано."
+
+msgid "Partition did not appear after partitioning."
+msgstr "Розділ не з’явився після розділення."
+
+msgid "Formatting failed. Drive may have been removed."
+msgstr "Не вдалося відформатувати накопичувач. Можливо, його від’єднано."
+
+msgid "Failed to mount USB drive: {}"
+msgstr "Не вдалося змонтувати USB-накопичувач: {}"
+
+msgid "mount failed: {}"
+msgstr "Помилка монтування: {}"
+
+msgid "Failed to extract install.wim/esd from ISO"
+msgstr "Не вдалося розпакувати install.wim/esd з ISO"
+
+msgid "install.esd is larger than 4 GB and cannot be stored on FAT32"
+msgstr "install.esd більший за 4 ГБ і не може зберігатися на FAT32"
+
+msgid "Drive removed or 7z error during extraction."
+msgstr "Накопичувач від’єднано або під час розпакування сталася помилка 7z."
+
+msgid "Drive removed or error while writing install image."
+msgstr "Накопичувач від’єднано або під час запису образу встановлення сталася помилка."
+
+msgid "Drive disconnected during final sync."
+msgstr "Накопичувач від’єднано під час фінальної синхронізації."
+
+msgid "Drive was unplugged during final sync."
+msgstr "Накопичувач від’єднали під час фінальної синхронізації."
+
+#. {} is a program name, then the system error
+msgid "Failed to start {}: {}"
+msgstr "Не вдалося запустити {}: {}"
+
+msgid "Wait failed: {}"
+msgstr "Помилка очікування: {}"
+
+#. DD mode: hybrid ISOs (Linux and others) written to the drive as-is
+
+#. Shown when a hybrid ISO has no volume label
+msgid "Bootable image"
+msgstr "Завантажувальний образ"
+
+#. {} is the ISO's volume label, e.g. Pop_OS_26.04_amd64
+msgid "{} · DD mode: written as-is"
+msgstr "{} · режим DD: записано без змін"
+
+msgid "The file is too small to be an ISO"
+msgstr "Файл замалий, щоб бути ISO"
+
+msgid "Not an ISO image"
+msgstr "Це не образ ISO"
+
+msgid "This ISO is not bootable"
+msgstr "Цей ISO не є завантажувальним"
+
+msgid "The ISO's partition table is not valid"
+msgstr "Таблиця розділів ISO недійсна"
+
+msgid "Not a Windows ISO, and not a hybrid ISO that can be written in DD mode"
+msgstr "Це не ISO Windows і не гібридний ISO, який можна записати в режимі DD"
+
+#. {} is the system error
+msgid "Cannot open ISO: {}"
+msgstr "Не вдалося відкрити ISO: {}"
+
+msgid "Writing image: {} / {} MB"
+msgstr "Запис образу: {} / {} МБ"
+
+msgid "USB drive is too small: needs {} MB, has {} MB"
+msgstr "USB-накопичувач замалий: потрібно {} МБ, доступно {} МБ"
+
+msgid "Drive removed or error while writing image."
+msgstr "Накопичувач від’єднано або під час запису образу сталася помилка."
+
+#. {} is a device such as /dev/sdb, then the system error
+msgid "Cannot open {}: {}"
+msgstr "Не вдалося відкрити {}: {}"
+
+#. {} is the system error
+msgid "Cannot read drive size: {}"
+msgstr "Не вдалося прочитати розмір накопичувача: {}"
+
+#. Bypass Windows 11 requirements (optional, off by default)
+msgid "Bypass Windows 11 requirements"
+msgstr "Обійти вимоги Windows 11"
+
+msgid "No TPM 2.0, Secure Boot or 4 GB RAM checks, and no Microsoft account required."
+msgstr "Без перевірок TPM 2.0, Secure Boot і 4 ГБ ОЗП; обліковий запис Microsoft не потрібен."
+
+#. {} is the system error
+msgid "Cannot write autounattend.xml: {}"
+msgstr "Не вдалося записати autounattend.xml: {}"
+
+#. Android app (shared with the desktop catalogs: the phone reads these same files)
+
+#. About dialog
+msgid "Create bootable Windows USB drives on Android"
+msgstr "Створюйте завантажувальні USB-накопичувачі Windows на Android"
+
+msgid "USB access, partitioning, FAT32, ISO reading and WIM splitting are built into WindUSB (Rust)."
+msgstr "Доступ до USB, розділення, FAT32, читання ISO та поділ WIM вбудовані у WindUSB (Rust)."
+
+msgid "Report an issue"
+msgstr "Повідомити про проблему"
+
+#. Drive selection
+msgid "Connect a USB drive with an OTG adapter"
+msgstr "Під’єднайте USB-накопичувач через OTG-адаптер"
+
+msgid "No USB drive found"
+msgstr "USB-накопичувач не знайдено"
+
+msgid "Refresh"
+msgstr "Оновити"
+
+msgid "Tap to allow access"
+msgstr "Торкніться, щоб дозволити доступ"
+
+msgid "Everything on it will be erased"
+msgstr "Усі дані на ньому буде стерто"
+
+#. ISO selection
+msgid "Windows, Linux or another bootable ISO"
+msgstr "Windows, Linux або інший завантажувальний ISO"
+
+msgid "Tap to browse"
+msgstr "Торкніться, щоб вибрати файл"
+
+msgid "Windows installer"
+msgstr "Інсталятор Windows"
+
+msgid "Windows setup will let you create a local account instead of signing in with a Microsoft account."
+msgstr "Програма встановлення Windows дасть змогу створити локальний обліковий запис замість входу з обліковим записом Microsoft."
+
+#. Flash steps
+msgid "Format"
+msgstr "Форматування"
+
+msgid "Boot files"
+msgstr "Завантажувальні файли"
+
+msgid "Windows image"
+msgstr "Образ Windows"
+
+msgid "Write image"
+msgstr "Запис образу"
+
+msgid "Finish"
+msgstr "Завершення"
+
+msgid "Keep the drive connected until it finishes."
+msgstr "Не від’єднуйте накопичувач до завершення."
+
+#. {} is a duration, e.g. 4:12
+msgid "Elapsed: {}"
+msgstr "Минуло часу: {}"
+
+#. Result screen
+msgid "Your Windows installer is ready"
+msgstr "Ваш інсталятор Windows готовий"
+
+msgid "Your bootable drive is ready"
+msgstr "Ваш завантажувальний накопичувач готовий"
+
+msgid "Boot the PC from this drive to install Windows."
+msgstr "Завантажте ПК із цього накопичувача, щоб встановити Windows."
+
+msgid "Boot the PC from this drive to start the system."
+msgstr "Завантажте ПК із цього накопичувача, щоб запустити систему."
+
+msgid "Drive"
+msgstr "Накопичувач"
+
+msgid "Image"
+msgstr "Образ"
+
+msgid "Time"
+msgstr "Час"
+
+msgid "Windows 11 requirements"
+msgstr "Вимоги Windows 11"
+
+msgid "Bypassed · local account allowed"
+msgstr "Обхід виконано · дозволено локальний обліковий запис"
+
+msgid "Flash another drive"
+msgstr "Записати інший накопичувач"
+
+msgid "Try again"
+msgstr "Повторити спробу"
+
+msgid "The app was closed while writing. Please flash the drive again."
+msgstr "Застосунок закрили під час запису. Запишіть накопичувач ще раз."
+
+#. Errors from the Android flasher; {} is the reason
+msgid "Cannot read ISO: {}"
+msgstr "Не вдалося прочитати ISO: {}"
+
+msgid "A file is larger than 4 GB and cannot be stored on FAT32"
+msgstr "Файл більший за 4 ГБ і не може зберігатися на FAT32"
+
+msgid "Drive removed or error while writing boot files."
+msgstr "Накопичувач від’єднано або під час запису завантажувальних файлів сталася помилка."
+
+msgid "Partitioning failed. Drive may have been removed."
+msgstr "Не вдалося розділити накопичувач. Можливо, його від’єднано."
+
+msgid "USB drive is full"
+msgstr "USB-накопичувач заповнений"
+
+msgid "Modified Russian edition · 2026-12-23. No warranty; redistribution under GPL-3.0-or-later. See License."
+msgstr "Українська редакція · 23.12.2026. Без гарантій; поширення за GPL-3.0-or-later. Див. «Ліцензія»."
+
+msgid "This USB supports both Legacy BIOS and UEFI boot."
+msgstr "Цей USB-накопичувач підтримує завантаження в режимах Legacy BIOS і UEFI."
+
+msgid "Windows ISO is missing required Legacy BIOS or UEFI boot files."
+msgstr "В ISO Windows відсутні обов’язкові файли завантаження Legacy BIOS або UEFI."
+
+#. Build-time check for required Windows boot code
+msgid "Windows boot code is unavailable in this build."
+msgstr "Завантажувальний код Windows недоступний у цій збірці."
+
+#. Successful USB flash: prompt for the explicit release action
+msgid "Writing finished. Press the button below to release the USB connection before unplugging."
+msgstr "Запис завершено. Натисніть кнопку нижче, щоб звільнити USB-з’єднання перед від’єднанням флешки."
+
+msgid "Safely remove USB"
+msgstr "Безпечно вилучити USB"
+
+msgid "Releasing USB..."
+msgstr "Звільнення USB..."
+
+msgid "WinD-USB released the USB connection. If Android mounts the drive, use Android's eject option before unplugging."
+msgstr "WinD-USB звільнив USB-з’єднання. Якщо Android змонтує накопичувач, скористайтеся системною командою вилучення перед від’єднанням."
+
+msgid "WinD-USB no longer holds this USB connection. Use Android's eject option before unplugging."
+msgstr "WinD-USB більше не утримує це USB-з’єднання. Скористайтеся системною командою вилучення Android перед від’єднанням."
+
+msgid "Could not release the USB connection. Use Android's eject option before unplugging."
+msgstr "Не вдалося звільнити USB-з’єднання. Скористайтеся системною командою вилучення Android перед від’єднанням."
+
+msgid "WinD-USB released the USB connection. You can now safely unplug it. If Android shows the drive in storage, eject it there first."
+msgstr "WinD-USB звільнив USB-з’єднання. Тепер накопичувач можна безпечно від’єднати. Якщо Android показує його у сховищі, спершу вилучіть його там."
+
+msgid "WinD-USB no longer holds this USB connection. If Android shows the drive in storage, eject it there; otherwise you can unplug it."
+msgstr "WinD-USB більше не утримує це USB-з’єднання. Якщо Android показує накопичувач у сховищі, вилучіть його там; інакше можна від’єднати."
+
+msgid "Could not release the USB connection. Keep it connected and try again."
+msgstr "Не вдалося звільнити USB-з’єднання. Не від’єднуйте накопичувач і спробуйте ще раз."
+
+#. Post-write data verification
+msgid "Verifying written data..."
+msgstr "Перевірка записаних даних…"
+
+msgid "Could not prepare USB drive verification."
+msgstr "Не вдалося підготувати перевірку USB-накопичувача."
+
+msgid "USB drive verification failed. Read-back data does not match the ISO."
+msgstr "Перевірку USB-накопичувача не пройдено: зчитані дані не збігаються з ISO."
+
+msgid "Could not verify written data on the USB drive."
+msgstr "Не вдалося перевірити записані дані на USB-накопичувачі."
+
+
+#. Operation log screen
+msgid "Operation log"
+msgstr "Журнал дій"
+
+msgid "Save as text"
+msgstr "Зберегти як текст"
+
+msgid "The log stays on this device until you save it."
+msgstr "Журнал зберігається на цьому пристрої, доки ви не збережете його у файл."
+
+msgid "No log entries yet."
+msgstr "Записів поки немає."
+
+msgid "Log saved."
+msgstr "Журнал збережено."
+
+msgid "Could not save the log."
+msgstr "Не вдалося зберегти журнал."

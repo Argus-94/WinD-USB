@@ -1,0 +1,513 @@
+# WindUSB-GUI translation template
+# This file is distributed under the same license as WindUSB-GUI (GPL-3.0-or-later).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: windusb-gui\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Window title
+msgid "WindUSB Creator"
+msgstr "Kreiilo WindUSB"
+
+#. Drive page
+msgid "Select USB Drive"
+msgstr "Elekti USB-diskon"
+
+msgid "Next"
+msgstr "Sekva"
+
+#. ISO page
+msgid "Select ISO"
+msgstr "Elekti ISO-on"
+
+msgid "Select ISO File"
+msgstr "Elekti ISO-dosieron"
+
+msgid "Click to browse"
+msgstr "Alklaku por foliumi"
+
+msgid "Back"
+msgstr "Reen"
+
+msgid "Flash USB"
+msgstr "Afluki USB-diskon"
+
+#. File chooser buttons (_ marks the keyboard shortcut letter)
+msgid "_Cancel"
+msgstr "_Nuligi"
+
+msgid "_Open"
+msgstr "_Malfermi"
+
+msgid "ISO images (*.iso)"
+msgstr "ISO-bildoj (*.iso)"
+
+msgid "Selected (Valid)"
+msgstr "Elektita (Valida)"
+
+msgid "Invalid ISO"
+msgstr "Nevalida ISO"
+
+msgid "Missing install.wim/esd"
+msgstr "Mankas install.wim/esd"
+
+#. Confirmation dialog. {} is the drive, e.g. /dev/sdb
+msgid "WARNING: ALL DATA on {} will be DELETED. Proceed?"
+msgstr "AVERTO: ĈIUJ PODATKOJ en {} estos FORSIGITAJ. Ĉi daŭrigi?"
+
+msgid "_Yes"
+msgstr "_Jes"
+
+msgid "_No"
+msgstr "_Ne"
+
+#. Progress page
+msgid "Waiting..."
+msgstr "Atendante..."
+
+msgid "Cancel"
+msgstr "Nuligi"
+
+msgid "Finish & Exit"
+msgstr "Fini kaj eliri"
+
+msgid "Close"
+msgstr "Fermi"
+
+#. Footer link to the PayPal donation page
+msgid "Donate"
+msgstr "Donaci"
+
+#. Shown when the donate link cannot be opened; the link is shown below it
+msgid "Could not open your web browser. You can copy the link below:"
+msgstr "Ne eblis malfermi vian retumilon. Vi povas kopii la suban ligilon:"
+
+#. Main menu (hamburger button) tooltip
+msgid "Main Menu"
+msgstr "Ĉefa menuo"
+
+#. Main menu item
+msgid "About WindUSB"
+msgstr "Pri WindUSB"
+
+#. Main menu item, and the title of the license window
+msgid "License"
+msgstr "Permesilo"
+
+#. Short description in the About window
+msgid "Create bootable Windows USB drives on Linux"
+msgstr "Krei prarestartigeblajn Windows-USB-diskojn en Linukso"
+
+#. About window: heading above the list of third-party tools bundled in the AppImage
+msgid "Bundled tools"
+msgstr "Inkluzivitaj iloj"
+
+#. Title of the donate window
+msgid "Support WindUSB"
+msgstr "Subteni WindUSB"
+
+#. Donate window: text above the payment options
+msgid "WindUSB is free and open source. If it helped you, consider supporting its development:"
+msgstr "WindUSB estas libera kaj malfermkoda. Se ĝi helpis vin, konsideru subteni ĝian disvolvadon:"
+
+#. Donate window button
+msgid "Donate with PayPal"
+msgstr "Donaci per PayPal"
+
+#. Donate window: heading of the Pix section (Pix is Brazil's instant payment system)
+msgid "Pix (Brazil)"
+msgstr "Pix (Brazilo)"
+
+#. Donate window: text above the Pix QR code
+msgid "Scan with your bank app, or copy the Pix code:"
+msgstr "Skanu per via banka aplikaĵo, aŭ kopiu la Pix-kodon:"
+
+#. Donate window button
+msgid "Copy Pix Code"
+msgstr "Kopii Pix-kodon"
+
+#. Shown on the Copy Pix Code button for 2 seconds after clicking it
+msgid "Copied!"
+msgstr "Kopiita!"
+
+msgid "Installation Finished! You can now safely unplug the drive."
+msgstr "Instalado finiĝis! Vi nun povas sekure eltiro/malkonekti la diskon."
+
+#. {} is the error message
+msgid "Error: {}"
+msgstr "Eraro: {}"
+
+msgid "Cannot locate application path"
+msgstr "Ne eblas trovi la vojon de la aplikaĵo"
+
+msgid "Cannot start pkexec: {}"
+msgstr "Ne eblas lansigi pkexec: {}"
+
+msgid "Authentication was cancelled or failed."
+msgstr "Aŭtentigo estis nuligita aŭ malsukcesis."
+
+msgid "The flashing helper exited unexpectedly."
+msgstr "La fluka helpilo neatendite eliris."
+
+#. Progress messages sent by the flashing helper
+msgid "Formatting drive {}..."
+msgstr "Formatante diskon {}..."
+
+msgid "Extracting install image..."
+msgstr "Eltirante instalan bildon..."
+
+msgid "Extracting boot files..."
+msgstr "Eltirante prapartajn dosierojn..."
+
+#. {} / {} are megabytes written / total
+msgid "Writing install image: {} / {} MB"
+msgstr "Skribante instalan bildon: {} / {} MB"
+
+msgid "Flushing cache: {} MB left"
+msgstr "Malplenigante kaŝmemoron: restas {} MB"
+
+msgid "Finishing writes, please don't unplug..."
+msgstr "Finante skribadon, bonvolu ne malkonekti..."
+
+#. Error messages sent by the flashing helper
+msgid "Helper must run as root"
+msgstr "La helpilo devas ruliĝi kiel root"
+
+msgid "Internal error"
+msgstr "Interna eraro"
+
+msgid "Cancelled"
+msgstr "Nuligita"
+
+msgid "Device not found: {}"
+msgstr "Aparato ne trovita: {}"
+
+msgid "Target is not under /dev"
+msgstr "La celo ne estas sub /dev"
+
+msgid "Cannot stat device: {}"
+msgstr "Ne eblas statigi aparaton: {}"
+
+msgid "Target is not a block device"
+msgstr "La celo ne estas blokaparato"
+
+msgid "lsblk failed: {}"
+msgstr "lsblk malsukcesis: {}"
+
+msgid "Refusing to write: target is not a USB disk"
+msgstr "Rilate al skribado: la celo ne estas USB-disko"
+
+msgid "ISO not found: {}"
+msgstr "ISO ne trovita: {}"
+
+msgid "ISO path is not a regular file"
+msgstr "La ISO-vojo ne estas regula dosiero"
+
+msgid "7z failed: {}"
+msgstr "7z malsukcesis: {}"
+
+msgid "Invalid ISO: install.wim/esd not found"
+msgstr "Nevalida ISO: install.wim/esd ne trovita"
+
+#. First {} is a size in MB, second {} lists the checked folders
+msgid "Not enough temporary disk space: need {} MB ({}). Free up space and try again."
+msgstr "Ne sufiĉas provizora diskspaco: bezonataj {} MB ({}). Liberigu spacon kaj reprovu."
+
+#. {} is a folder, then the system error
+msgid "Cannot create {}: {}"
+msgstr "Ne eblas krei {}: {}"
+
+msgid "Drive disconnected before formatting"
+msgstr "Disko malkonektiĝis antaŭ formatado"
+
+msgid "Partitioning failed (sgdisk). Drive may have been removed."
+msgstr "Dispartigo malsukcesis (sgdisk). La disko eble estis forigita."
+
+msgid "Partition did not appear after partitioning."
+msgstr "Partio ne aperis post dispartigo."
+
+msgid "Formatting failed. Drive may have been removed."
+msgstr "Formatado malsukcesis. La disko eble estis forigita."
+
+msgid "Failed to mount USB drive: {}"
+msgstr "Malsukcesis munti USB-diskon: {}"
+
+msgid "mount failed: {}"
+msgstr "mount malsukcesis: {}"
+
+msgid "Failed to extract install.wim/esd from ISO"
+msgstr "Malsukcesis eltiri install.wim/esd el ISO"
+
+msgid "install.esd is larger than 4 GB and cannot be stored on FAT32"
+msgstr "install.esd estas pli granda ol 4 GB kaj ne povas esti konservita en FAT32"
+
+msgid "Drive removed or 7z error during extraction."
+msgstr "Disko forigita aŭ eraro de 7z dum eltiro."
+
+msgid "Drive removed or error while writing install image."
+msgstr "Disko forigita aŭ eraro dum skribado de instala bildo."
+
+msgid "Drive disconnected during final sync."
+msgstr "Disko malkonektiĝis dum fina sinkronigo."
+
+msgid "Drive was unplugged during final sync."
+msgstr "Disko estis eltirita dum fina sinkronigo."
+
+#. {} is a program name, then the system error
+msgid "Failed to start {}: {}"
+msgstr "Malsukcesis lanĉi {}: {}"
+
+msgid "Wait failed: {}"
+msgstr "Atendo malsukcesis: {}"
+
+#. DD mode: hybrid ISOs (Linux and others) written to the drive as-is
+
+#. Shown when a hybrid ISO has no volume label
+msgid "Bootable image"
+msgstr "Startigebla bildo"
+
+#. {} is the ISO's volume label, e.g. Pop_OS_26.04_amd64
+msgid "{} · DD mode: written as-is"
+msgstr "{} · DD-reĝimo: skribata senŝanĝe"
+
+msgid "The file is too small to be an ISO"
+msgstr "La dosiero estas tro malgranda por esti ISO"
+
+msgid "Not an ISO image"
+msgstr "Ne estas ISO-bildo"
+
+msgid "This ISO is not bootable"
+msgstr "Ĉi tiu ISO ne estas startigebla"
+
+msgid "The ISO's partition table is not valid"
+msgstr "La subdisk-tabelo de la ISO ne validas"
+
+msgid "Not a Windows ISO, and not a hybrid ISO that can be written in DD mode"
+msgstr "Nek Windows-ISO, nek hibrida ISO skribebla en DD-reĝimo"
+
+#. {} is the system error
+msgid "Cannot open ISO: {}"
+msgstr "Ne eblas malfermi la ISO-on: {}"
+
+msgid "Writing image: {} / {} MB"
+msgstr "Skribante bildon: {} / {} MB"
+
+msgid "USB drive is too small: needs {} MB, has {} MB"
+msgstr "La USB-disko estas tro malgranda: bezonas {} MB, havas {} MB"
+
+msgid "Drive removed or error while writing image."
+msgstr "Disko forigita aŭ eraro dum skribado de la bildo."
+
+#. {} is a device such as /dev/sdb, then the system error
+msgid "Cannot open {}: {}"
+msgstr "Ne eblas malfermi {}: {}"
+
+#. {} is the system error
+msgid "Cannot read drive size: {}"
+msgstr "Ne eblas legi la grandon de la disko: {}"
+
+#. Bypass Windows 11 requirements (optional, off by default)
+msgid "Bypass Windows 11 requirements"
+msgstr "Preteriri la postulojn de Windows 11"
+
+msgid "No TPM 2.0, Secure Boot or 4 GB RAM checks, and no Microsoft account required."
+msgstr "Neniu kontrolo de TPM 2.0, Sekura Startigo aŭ 4 GB da RAM, kaj neniu Microsoft-konto bezonata."
+
+#. {} is the system error
+msgid "Cannot write autounattend.xml: {}"
+msgstr "Ne eblas skribi autounattend.xml: {}"
+
+#. Android app (shared with the desktop catalogs: the phone reads these same files)
+
+#. About dialog
+msgid "Create bootable Windows USB drives on Android"
+msgstr "Kreu startigeblajn Windows-USB-diskojn ĉe Android"
+
+msgid "USB access, partitioning, FAT32, ISO reading and WIM splitting are built into WindUSB (Rust)."
+msgstr "USB-aliro, subdiskigo, FAT32, ISO-legado kaj WIM-dividado estas enkonstruitaj en WindUSB (Rust)."
+
+msgid "Report an issue"
+msgstr "Raporti problemon"
+
+#. Drive selection
+msgid "Connect a USB drive with an OTG adapter"
+msgstr "Konektu USB-diskon per OTG-adaptilo"
+
+msgid "No USB drive found"
+msgstr "Neniu USB-disko trovita"
+
+msgid "Refresh"
+msgstr "Reŝargi"
+
+msgid "Tap to allow access"
+msgstr "Tuŝetu por permesi aliron"
+
+msgid "Everything on it will be erased"
+msgstr "Ĉio sur ĝi estos forviŝita"
+
+#. ISO selection
+msgid "Windows, Linux or another bootable ISO"
+msgstr "Windows, Linukso aŭ alia startigebla ISO"
+
+msgid "Tap to browse"
+msgstr "Tuŝetu por foliumi"
+
+msgid "Windows installer"
+msgstr "Windows-instalilo"
+
+msgid "Windows setup will let you create a local account instead of signing in with a Microsoft account."
+msgstr "La Windows-instalado lasos vin krei lokan konton anstataŭ ensaluti per Microsoft-konto."
+
+#. Flash steps
+msgid "Format"
+msgstr "Formati"
+
+msgid "Boot files"
+msgstr "Startdosieroj"
+
+msgid "Windows image"
+msgstr "Windows-bildo"
+
+msgid "Write image"
+msgstr "Skribi bildon"
+
+msgid "Finish"
+msgstr "Fini"
+
+msgid "Keep the drive connected until it finishes."
+msgstr "Tenu la diskon konektita ĝis la fino."
+
+#. {} is a duration, e.g. 4:12
+msgid "Elapsed: {}"
+msgstr "Pasinta tempo: {}"
+
+#. Result screen
+msgid "Your Windows installer is ready"
+msgstr "Via Windows-instalilo pretas"
+
+msgid "Your bootable drive is ready"
+msgstr "Via startigebla disko pretas"
+
+msgid "Boot the PC from this drive to install Windows."
+msgstr "Startigu la komputilon de ĉi tiu disko por instali Windows."
+
+msgid "Boot the PC from this drive to start the system."
+msgstr "Startigu la komputilon de ĉi tiu disko por lanĉi la sistemon."
+
+msgid "Drive"
+msgstr "Disko"
+
+msgid "Image"
+msgstr "Bildo"
+
+msgid "Time"
+msgstr "Tempo"
+
+msgid "Windows 11 requirements"
+msgstr "Postuloj de Windows 11"
+
+msgid "Bypassed · local account allowed"
+msgstr "Preteririta · loka konto permesata"
+
+msgid "Flash another drive"
+msgstr "Afluki alian diskon"
+
+msgid "Try again"
+msgstr "Reprovi"
+
+msgid "The app was closed while writing. Please flash the drive again."
+msgstr "La aplikaĵo fermiĝis dum skribado. Bonvolu afluki la diskon denove."
+
+#. Errors from the Android flasher; {} is the reason
+msgid "Cannot read ISO: {}"
+msgstr "Ne eblas legi la ISO-on: {}"
+
+msgid "A file is larger than 4 GB and cannot be stored on FAT32"
+msgstr "Dosiero estas pli granda ol 4 GB kaj ne konserveblas en FAT32"
+
+msgid "Drive removed or error while writing boot files."
+msgstr "Disko forigita aŭ eraro dum skribado de startdosieroj."
+
+msgid "Partitioning failed. Drive may have been removed."
+msgstr "Subdiskigo malsukcesis. La disko eble estis forigita."
+
+msgid "USB drive is full"
+msgstr "La USB-disko estas plena"
+
+msgid "Modified Russian edition · 2026-12-23. No warranty; redistribution under GPL-3.0-or-later. See License."
+msgstr "Modifita rusa eldono · 2026-12-23. Sen garantio; redistribuo laŭ GPL-3.0-or-later. Vidu Licencon."
+
+msgid "This USB supports both Legacy BIOS and UEFI boot."
+msgstr "Ĉi tiu USB-disko subtenas startigon kaj en Legacy BIOS kaj en UEFI."
+
+msgid "Windows ISO is missing required Legacy BIOS or UEFI boot files."
+msgstr "En la Vindoza ISO mankas la necesaj Legacy BIOS aŭ UEFI-startdosieroj."
+
+#. Build-time check for required Windows boot code
+msgid "Windows boot code is unavailable in this build."
+msgstr "La Vindoza startkodo ne disponeblas en ĉi tiu versio."
+
+#. Successful USB flash: prompt for the explicit release action
+msgid "Writing finished. Press the button below to release the USB connection before unplugging."
+msgstr "La skribado finiĝis. Premu la suban butonon por liberigi la USB-konekton antaŭ ol malkonekti."
+
+msgid "Safely remove USB"
+msgstr "Sekure forigi USB"
+
+msgid "Releasing USB..."
+msgstr "Liberigante USB..."
+
+msgid "WinD-USB released the USB connection. If Android mounts the drive, use Android's eject option before unplugging."
+msgstr "WinD-USB liberigis la USB-konekton. Se Android muntas la diskon, uzu la elĵetan opcion de Android antaŭ ol malkonekti."
+
+msgid "WinD-USB no longer holds this USB connection. Use Android's eject option before unplugging."
+msgstr "WinD-USB ne plu tenas ĉi tiun USB-konekton. Uzu la elĵetan opcion de Android antaŭ ol malkonekti."
+
+msgid "Could not release the USB connection. Use Android's eject option before unplugging."
+msgstr "Ne eblis liberigi la USB-konekton. Uzu la elĵetan opcion de Android antaŭ ol malkonekti."
+
+msgid "WinD-USB released the USB connection. You can now safely unplug it. If Android shows the drive in storage, eject it there first."
+msgstr "WinD-USB liberigis la USB-konekton. Nun vi povas sekure malkonekti ĝin. Se Android montras la diskon en stokado, unue elĵetu ĝin tie."
+
+msgid "WinD-USB no longer holds this USB connection. If Android shows the drive in storage, eject it there; otherwise you can unplug it."
+msgstr "WinD-USB ne plu tenas ĉi tiun USB-konekton. Se Android montras la diskon en stokado, elĵetu ĝin tie; alie vi povas malkonekti ĝin."
+
+msgid "Could not release the USB connection. Keep it connected and try again."
+msgstr "Ne eblis liberigi la USB-konekton. Lasu ĝin konektita kaj provu denove."
+
+#. Post-write data verification
+msgid "Verifying written data..."
+msgstr "Kontrolante la skribitajn datumojn..."
+
+msgid "Could not prepare USB drive verification."
+msgstr "Ne eblis prepari la kontrolon de la USB-disko."
+
+msgid "USB drive verification failed. Read-back data does not match the ISO."
+msgstr "La kontrolo de la USB-disko malsukcesis. La legitaj datumoj ne kongruas kun la ISO-bildo."
+
+msgid "Could not verify written data on the USB drive."
+msgstr "Ne eblis kontroli la skribitajn datumojn en la USB-disko."
+
+
+#. Operation log screen
+msgid "Operation log"
+msgstr "Protokolo de operacioj"
+
+msgid "Save as text"
+msgstr "Konservi kiel tekston"
+
+msgid "The log stays on this device until you save it."
+msgstr "La protokolo restas sur ĉi tiu aparato ĝis vi konservas ĝin."
+
+msgid "No log entries yet."
+msgstr "Ankoraŭ ne estas protokolaj eroj."
+
+msgid "Log saved."
+msgstr "Protokolo konservita."
+
+msgid "Could not save the log."
+msgstr "Ne eblis konservi la protokolon."

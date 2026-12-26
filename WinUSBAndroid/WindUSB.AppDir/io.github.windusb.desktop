@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=WinD-USB
+Comment=Create Windows Bootable USB
+Keywords=windows;usb;flash;boot;
+Exec=AppRun
+Icon=io.github.windusb
+Terminal=false
+Categories=System;
+X-AppImage-Version=1.2.11
+StartupNotify=true
+StartupWMClass=io.github.windusb

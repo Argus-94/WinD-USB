@@ -1,0 +1,513 @@
+# WindUSB-GUI translation: Spanish
+# This file is distributed under the same license as WindUSB-GUI (GPL-3.0-or-later).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: windusb-gui\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Window title
+msgid "WindUSB Creator"
+msgstr "WindUSB - Creador de USB"
+
+#. Drive page
+msgid "Select USB Drive"
+msgstr "Seleccione la unidad USB"
+
+msgid "Next"
+msgstr "Siguiente"
+
+#. ISO page
+msgid "Select ISO"
+msgstr "Seleccione la ISO"
+
+msgid "Select ISO File"
+msgstr "Seleccionar archivo ISO"
+
+msgid "Click to browse"
+msgstr "Haga clic para buscar"
+
+msgid "Back"
+msgstr "Atrás"
+
+msgid "Flash USB"
+msgstr "Grabar USB"
+
+#. File chooser buttons (_ marks the keyboard shortcut letter)
+msgid "_Cancel"
+msgstr "_Cancelar"
+
+msgid "_Open"
+msgstr "_Abrir"
+
+msgid "ISO images (*.iso)"
+msgstr "Imágenes ISO (*.iso)"
+
+msgid "Selected (Valid)"
+msgstr "Seleccionada (válida)"
+
+msgid "Invalid ISO"
+msgstr "ISO no válida"
+
+msgid "Missing install.wim/esd"
+msgstr "Falta install.wim/esd"
+
+#. Confirmation dialog. {} is the drive, e.g. /dev/sdb
+msgid "WARNING: ALL DATA on {} will be DELETED. Proceed?"
+msgstr "ADVERTENCIA: TODOS LOS DATOS de {} serán BORRADOS. ¿Continuar?"
+
+msgid "_Yes"
+msgstr "_Sí"
+
+msgid "_No"
+msgstr "_No"
+
+#. Progress page
+msgid "Waiting..."
+msgstr "Esperando..."
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Finish & Exit"
+msgstr "Finalizar y salir"
+
+msgid "Close"
+msgstr "Cerrar"
+
+#. Footer link to the PayPal donation page
+msgid "Donate"
+msgstr "Donar"
+
+#. Shown when the donate link cannot be opened; the link is shown below it
+msgid "Could not open your web browser. You can copy the link below:"
+msgstr "No se pudo abrir el navegador web. Puede copiar el enlace a continuación:"
+
+#. Main menu (hamburger button) tooltip
+msgid "Main Menu"
+msgstr "Menú principal"
+
+#. Main menu item
+msgid "About WindUSB"
+msgstr "Acerca de WindUSB"
+
+#. Main menu item, and the title of the license window
+msgid "License"
+msgstr "Licencia"
+
+#. Short description in the About window
+msgid "Create bootable Windows USB drives on Linux"
+msgstr "Crea memorias USB de arranque de Windows en Linux"
+
+#. About window: heading above the list of third-party tools bundled in the AppImage
+msgid "Bundled tools"
+msgstr "Herramientas incluidas"
+
+#. Title of the donate window
+msgid "Support WindUSB"
+msgstr "Apoya WindUSB"
+
+#. Donate window: text above the payment options
+msgid "WindUSB is free and open source. If it helped you, consider supporting its development:"
+msgstr "WindUSB es gratuito y de código abierto. Si te ayudó, considera apoyar su desarrollo:"
+
+#. Donate window button
+msgid "Donate with PayPal"
+msgstr "Donar con PayPal"
+
+#. Donate window: heading of the Pix section (Pix is Brazil's instant payment system)
+msgid "Pix (Brazil)"
+msgstr "Pix (Brasil)"
+
+#. Donate window: text above the Pix QR code
+msgid "Scan with your bank app, or copy the Pix code:"
+msgstr "Escanea con la app de tu banco o copia el código Pix:"
+
+#. Donate window button
+msgid "Copy Pix Code"
+msgstr "Copiar código Pix"
+
+#. Shown on the Copy Pix Code button for 2 seconds after clicking it
+msgid "Copied!"
+msgstr "¡Copiado!"
+
+msgid "Installation Finished! You can now safely unplug the drive."
+msgstr "¡Instalación completada! Ya puede desconectar la unidad de forma segura."
+
+#. {} is the error message
+msgid "Error: {}"
+msgstr "Error: {}"
+
+msgid "Cannot locate application path"
+msgstr "No se puede localizar la ruta de la aplicación"
+
+msgid "Cannot start pkexec: {}"
+msgstr "No se puede iniciar pkexec: {}"
+
+msgid "Authentication was cancelled or failed."
+msgstr "La autenticación fue cancelada o falló."
+
+msgid "The flashing helper exited unexpectedly."
+msgstr "El proceso de grabación terminó inesperadamente."
+
+#. Progress messages sent by the flashing helper
+msgid "Formatting drive {}..."
+msgstr "Formateando la unidad {}..."
+
+msgid "Extracting install image..."
+msgstr "Extrayendo la imagen de instalación..."
+
+msgid "Extracting boot files..."
+msgstr "Extrayendo archivos de arranque..."
+
+#. {} / {} are megabytes written / total
+msgid "Writing install image: {} / {} MB"
+msgstr "Escribiendo la imagen de instalación: {} / {} MB"
+
+msgid "Flushing cache: {} MB left"
+msgstr "Vaciando la caché: quedan {} MB"
+
+msgid "Finishing writes, please don't unplug..."
+msgstr "Finalizando la escritura, no desconecte la unidad..."
+
+#. Error messages sent by the flashing helper
+msgid "Helper must run as root"
+msgstr "El asistente debe ejecutarse como root"
+
+msgid "Internal error"
+msgstr "Error interno"
+
+msgid "Cancelled"
+msgstr "Cancelado"
+
+msgid "Device not found: {}"
+msgstr "Dispositivo no encontrado: {}"
+
+msgid "Target is not under /dev"
+msgstr "El destino no está en /dev"
+
+msgid "Cannot stat device: {}"
+msgstr "No se puede obtener información del dispositivo: {}"
+
+msgid "Target is not a block device"
+msgstr "El destino no es un dispositivo de bloques"
+
+msgid "lsblk failed: {}"
+msgstr "lsblk falló: {}"
+
+msgid "Refusing to write: target is not a USB disk"
+msgstr "Escritura rechazada: el destino no es un disco USB"
+
+msgid "ISO not found: {}"
+msgstr "ISO no encontrada: {}"
+
+msgid "ISO path is not a regular file"
+msgstr "La ruta de la ISO no es un archivo normal"
+
+msgid "7z failed: {}"
+msgstr "7z falló: {}"
+
+msgid "Invalid ISO: install.wim/esd not found"
+msgstr "ISO no válida: no se encontró install.wim/esd"
+
+#. First {} is a size in MB, second {} lists the checked folders
+msgid "Not enough temporary disk space: need {} MB ({}). Free up space and try again."
+msgstr "Espacio temporal en disco insuficiente: se necesitan {} MB ({}). Libere espacio e inténtelo de nuevo."
+
+#. {} is a folder, then the system error
+msgid "Cannot create {}: {}"
+msgstr "No se puede crear {}: {}"
+
+msgid "Drive disconnected before formatting"
+msgstr "La unidad se desconectó antes de formatear"
+
+msgid "Partitioning failed (sgdisk). Drive may have been removed."
+msgstr "Error al particionar (sgdisk). Es posible que la unidad se haya extraído."
+
+msgid "Partition did not appear after partitioning."
+msgstr "La partición no apareció después de particionar."
+
+msgid "Formatting failed. Drive may have been removed."
+msgstr "Error al formatear. Es posible que la unidad se haya extraído."
+
+msgid "Failed to mount USB drive: {}"
+msgstr "No se pudo montar la unidad USB: {}"
+
+msgid "mount failed: {}"
+msgstr "falló el montaje: {}"
+
+msgid "Failed to extract install.wim/esd from ISO"
+msgstr "No se pudo extraer install.wim/esd de la ISO"
+
+msgid "install.esd is larger than 4 GB and cannot be stored on FAT32"
+msgstr "install.esd ocupa más de 4 GB y no se puede almacenar en FAT32"
+
+msgid "Drive removed or 7z error during extraction."
+msgstr "Unidad extraída o error de 7z durante la extracción."
+
+msgid "Drive removed or error while writing install image."
+msgstr "Unidad extraída o error al escribir la imagen de instalación."
+
+msgid "Drive disconnected during final sync."
+msgstr "La unidad se desconectó durante la sincronización final."
+
+msgid "Drive was unplugged during final sync."
+msgstr "La unidad fue retirada durante la sincronización final."
+
+#. {} is a program name, then the system error
+msgid "Failed to start {}: {}"
+msgstr "No se pudo iniciar {}: {}"
+
+msgid "Wait failed: {}"
+msgstr "Error al esperar el proceso: {}"
+
+#. DD mode: hybrid ISOs (Linux and others) written to the drive as-is
+
+#. Shown when a hybrid ISO has no volume label
+msgid "Bootable image"
+msgstr "Imagen arrancable"
+
+#. {} is the ISO's volume label, e.g. Pop_OS_26.04_amd64
+msgid "{} · DD mode: written as-is"
+msgstr "{} · Modo DD: se escribe tal cual"
+
+msgid "The file is too small to be an ISO"
+msgstr "El archivo es demasiado pequeño para ser una ISO"
+
+msgid "Not an ISO image"
+msgstr "No es una imagen ISO"
+
+msgid "This ISO is not bootable"
+msgstr "Esta ISO no es arrancable"
+
+msgid "The ISO's partition table is not valid"
+msgstr "La tabla de particiones de la ISO no es válida"
+
+msgid "Not a Windows ISO, and not a hybrid ISO that can be written in DD mode"
+msgstr "No es una ISO de Windows ni una ISO híbrida que se pueda escribir en modo DD"
+
+#. {} is the system error
+msgid "Cannot open ISO: {}"
+msgstr "No se puede abrir la ISO: {}"
+
+msgid "Writing image: {} / {} MB"
+msgstr "Escribiendo la imagen: {} / {} MB"
+
+msgid "USB drive is too small: needs {} MB, has {} MB"
+msgstr "La unidad USB es demasiado pequeña: necesita {} MB y tiene {} MB"
+
+msgid "Drive removed or error while writing image."
+msgstr "Unidad extraída o error al escribir la imagen."
+
+#. {} is a device such as /dev/sdb, then the system error
+msgid "Cannot open {}: {}"
+msgstr "No se puede abrir {}: {}"
+
+#. {} is the system error
+msgid "Cannot read drive size: {}"
+msgstr "No se puede leer el tamaño de la unidad: {}"
+
+#. Bypass Windows 11 requirements (optional, off by default)
+msgid "Bypass Windows 11 requirements"
+msgstr "Omitir los requisitos de Windows 11"
+
+msgid "No TPM 2.0, Secure Boot or 4 GB RAM checks, and no Microsoft account required."
+msgstr "Sin comprobaciones de TPM 2.0, Arranque seguro ni 4 GB de RAM, y sin cuenta Microsoft obligatoria."
+
+#. {} is the system error
+msgid "Cannot write autounattend.xml: {}"
+msgstr "No se puede escribir autounattend.xml: {}"
+
+#. Android app (shared with the desktop catalogs: the phone reads these same files)
+
+#. About dialog
+msgid "Create bootable Windows USB drives on Android"
+msgstr "Cree unidades USB de arranque de Windows en Android"
+
+msgid "USB access, partitioning, FAT32, ISO reading and WIM splitting are built into WindUSB (Rust)."
+msgstr "El acceso USB, el particionado, FAT32, la lectura de ISO y la división de WIM están integrados en WindUSB (Rust)."
+
+msgid "Report an issue"
+msgstr "Informar de un problema"
+
+#. Drive selection
+msgid "Connect a USB drive with an OTG adapter"
+msgstr "Conecte una unidad USB con un adaptador OTG"
+
+msgid "No USB drive found"
+msgstr "No se encontró ninguna unidad USB"
+
+msgid "Refresh"
+msgstr "Actualizar"
+
+msgid "Tap to allow access"
+msgstr "Toque para permitir el acceso"
+
+msgid "Everything on it will be erased"
+msgstr "Se borrará todo su contenido"
+
+#. ISO selection
+msgid "Windows, Linux or another bootable ISO"
+msgstr "Windows, Linux u otra ISO de arranque"
+
+msgid "Tap to browse"
+msgstr "Toque para explorar"
+
+msgid "Windows installer"
+msgstr "Instalador de Windows"
+
+msgid "Windows setup will let you create a local account instead of signing in with a Microsoft account."
+msgstr "La instalación de Windows le permitirá crear una cuenta local en lugar de iniciar sesión con una cuenta Microsoft."
+
+#. Flash steps
+msgid "Format"
+msgstr "Formatear"
+
+msgid "Boot files"
+msgstr "Archivos de arranque"
+
+msgid "Windows image"
+msgstr "Imagen de Windows"
+
+msgid "Write image"
+msgstr "Escribir imagen"
+
+msgid "Finish"
+msgstr "Finalizar"
+
+msgid "Keep the drive connected until it finishes."
+msgstr "Mantenga la unidad conectada hasta que termine."
+
+#. {} is a duration, e.g. 4:12
+msgid "Elapsed: {}"
+msgstr "Transcurrido: {}"
+
+#. Result screen
+msgid "Your Windows installer is ready"
+msgstr "Su instalador de Windows está listo"
+
+msgid "Your bootable drive is ready"
+msgstr "Su unidad de arranque está lista"
+
+msgid "Boot the PC from this drive to install Windows."
+msgstr "Arranque el PC desde esta unidad para instalar Windows."
+
+msgid "Boot the PC from this drive to start the system."
+msgstr "Arranque el PC desde esta unidad para iniciar el sistema."
+
+msgid "Drive"
+msgstr "Unidad"
+
+msgid "Image"
+msgstr "Imagen"
+
+msgid "Time"
+msgstr "Tiempo"
+
+msgid "Windows 11 requirements"
+msgstr "Requisitos de Windows 11"
+
+msgid "Bypassed · local account allowed"
+msgstr "Omitidos · cuenta local permitida"
+
+msgid "Flash another drive"
+msgstr "Grabar otra unidad"
+
+msgid "Try again"
+msgstr "Intentar de nuevo"
+
+msgid "The app was closed while writing. Please flash the drive again."
+msgstr "La aplicación se cerró durante la escritura. Vuelva a grabar la unidad."
+
+#. Errors from the Android flasher; {} is the reason
+msgid "Cannot read ISO: {}"
+msgstr "No se puede leer la ISO: {}"
+
+msgid "A file is larger than 4 GB and cannot be stored on FAT32"
+msgstr "Un archivo supera los 4 GB y no se puede guardar en FAT32"
+
+msgid "Drive removed or error while writing boot files."
+msgstr "Unidad extraída o error al escribir los archivos de arranque."
+
+msgid "Partitioning failed. Drive may have been removed."
+msgstr "Falló el particionado. Es posible que la unidad se haya extraído."
+
+msgid "USB drive is full"
+msgstr "La unidad USB está llena"
+
+msgid "Modified Russian edition · 2026-12-23. No warranty; redistribution under GPL-3.0-or-later. See License."
+msgstr "Edición rusa modificada · 2026-12-23. Sin garantía; redistribución bajo GPL-3.0-or-later. Consulte la licencia."
+
+msgid "This USB supports both Legacy BIOS and UEFI boot."
+msgstr "Esta unidad USB admite el arranque tanto en Legacy BIOS como en UEFI."
+
+msgid "Windows ISO is missing required Legacy BIOS or UEFI boot files."
+msgstr "Faltan archivos de arranque obligatorios de Legacy BIOS o UEFI en la ISO de Windows."
+
+#. Build-time check for required Windows boot code
+msgid "Windows boot code is unavailable in this build."
+msgstr "El código de arranque de Windows no está disponible en esta versión."
+
+#. Successful USB flash: prompt for the explicit release action
+msgid "Writing finished. Press the button below to release the USB connection before unplugging."
+msgstr "La escritura ha terminado. Pulsa el botón de abajo para liberar la conexión USB antes de desconectarla."
+
+msgid "Safely remove USB"
+msgstr "Quitar USB de forma segura"
+
+msgid "Releasing USB..."
+msgstr "Liberando USB..."
+
+msgid "WinD-USB released the USB connection. If Android mounts the drive, use Android's eject option before unplugging."
+msgstr "WinD-USB ha liberado la conexión USB. Si Android monta la unidad, usa la opción de expulsión de Android antes de desconectarla."
+
+msgid "WinD-USB no longer holds this USB connection. Use Android's eject option before unplugging."
+msgstr "WinD-USB ya no mantiene esta conexión USB. Usa la opción de expulsión de Android antes de desconectarla."
+
+msgid "Could not release the USB connection. Use Android's eject option before unplugging."
+msgstr "No se pudo liberar la conexión USB. Usa la opción de expulsión de Android antes de desconectarla."
+
+msgid "WinD-USB released the USB connection. You can now safely unplug it. If Android shows the drive in storage, eject it there first."
+msgstr "WinD-USB ha liberado la conexión USB. Ya puedes desconectar la unidad de forma segura. Si Android muestra la unidad en el almacenamiento, expúlsala allí primero."
+
+msgid "WinD-USB no longer holds this USB connection. If Android shows the drive in storage, eject it there; otherwise you can unplug it."
+msgstr "WinD-USB ya no mantiene esta conexión USB. Si Android muestra la unidad en el almacenamiento, expúlsala allí; de lo contrario, puedes desconectarla."
+
+msgid "Could not release the USB connection. Keep it connected and try again."
+msgstr "No se pudo liberar la conexión USB. Mantén la unidad conectada e inténtalo de nuevo."
+
+#. Post-write data verification
+msgid "Verifying written data..."
+msgstr "Verificando los datos escritos..."
+
+msgid "Could not prepare USB drive verification."
+msgstr "No se pudo preparar la verificación de la unidad USB."
+
+msgid "USB drive verification failed. Read-back data does not match the ISO."
+msgstr "Falló la verificación de la unidad USB. Los datos leídos no coinciden con la ISO."
+
+msgid "Could not verify written data on the USB drive."
+msgstr "No se pudieron verificar los datos escritos en la unidad USB."
+
+
+#. Operation log screen
+msgid "Operation log"
+msgstr "Registro de operaciones"
+
+msgid "Save as text"
+msgstr "Guardar como texto"
+
+msgid "The log stays on this device until you save it."
+msgstr "El registro permanece en este dispositivo hasta que lo guardes."
+
+msgid "No log entries yet."
+msgstr "Aún no hay entradas en el registro."
+
+msgid "Log saved."
+msgstr "Registro guardado."
+
+msgid "Could not save the log."
+msgstr "No se pudo guardar el registro."

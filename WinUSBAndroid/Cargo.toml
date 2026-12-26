@@ -1,0 +1,23 @@
+[package]
+name = "windusb-gui"
+version = "1.2.11"
+authors = ["Broly <jack_sparrow_xv@proton.me>"]
+edition = "2021"
+description = "WinD-USB: create bootable Windows USB drives on Linux and Android"
+license = "GPL-3.0-or-later"
+
+[dependencies]
+libc = "0.2"
+ctrlc = "3.4"
+glib = "0.18"
+gtk4 = "0.5"
+qrcode = { version = "0.14", default-features = false }
+# Shared with the Android app: hybrid ISO detection + DD writer, bypass XML.
+windusb-core = { path = "android/core" }
+
+[patch.crates-io]
+mkmsbr = { path = "android/vendor/mkmsbr" }
+
+[dependencies.libadwaita]
+version = "0.2"
+features = ["v1_2"]
